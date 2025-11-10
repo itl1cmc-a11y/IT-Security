@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Canadian Medical Center — IT Security: You Are Phished!</title>
+  <meta name="description" content="Canadian Medical Center Security Awareness Campaign — Learn how to identify and avoid phishing attacks." />
+  <style>
+    :root{
+      --brand:#0b5f7a;
+      --accent:#ffd166;
+      --bg:#f4faff;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --danger:#d9534f;
+      --success:#2a9d8f;
+      --radius:16px;
+      font-family:'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:linear-gradient(180deg,#e6f3f8 0%,#f8feff 100%);color:#052a2e;line-height:1.6;}
+    .container{max-width:1000px;margin:40px auto;padding:20px;}
+    header{text-align:center;margin-bottom:30px;position:relative;}
+    header img{width:120px;height:auto;margin-bottom:10px;}
+    h1{font-size:38px;color:var(--danger);margin-bottom:10px;text-transform:uppercase;letter-spacing:1px;animation:pop 0.8s ease-in-out;}
+    p.lead{color:var(--muted);font-size:16px;}
+    .campaign-tag{display:inline-block;background:var(--brand);color:#fff;padding:6px 14px;border-radius:20px;margin-top:10px;font-weight:600;letter-spacing:0.5px;animation:fadeIn 1.5s ease-in-out;}
+    main.card{background:var(--card);border-radius:var(--radius);padding:30px;box-shadow:0 10px 25px rgba(11,95,122,0.15);animation:fadeIn 1s ease-in-out;}
+    h2{color:var(--brand);margin-top:20px;font-size:22px;}
+    ul{padding-left:20px;margin-top:10px;}
+    li{margin:8px 0;}
+    strong{color:var(--brand);}
+    p{margin-top:10px;}
+    footer{text-align:center;margin-top:30px;color:var(--muted);font-size:13px;}
+    .highlight{background:var(--accent);padding:4px 8px;border-radius:8px;color:#000;font-weight:600;}
+    .tips{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px;}
+    .tip-box{background:#f8ffff;padding:16px;border-left:5px solid var(--success);border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.05);transition:transform 0.3s ease, box-shadow 0.3s ease;}
+    .tip-box:hover{transform:translateY(-4px);box-shadow:0 8px 20px rgba(11,95,122,0.2);}
+    .tip-box.danger{border-left-color:var(--danger);}
+    @keyframes fadeIn{from{opacity:0;transform:translateY(15px);}to{opacity:1;transform:translateY(0);}}
+    @keyframes pop{0%{transform:scale(0.8);opacity:0;}100%{transform:scale(1);opacity:1;}}
+    @media(max-width:768px){.tips{grid-template-columns:1fr;}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="https://www.canadiancmc.com/wp-content/uploads/2024/06/CMC-Logo-resizenew.png" alt="Canadian Medical Center Logo" />
+      <h1>You Are Phished!</h1>
+      <p class="lead">Canadian Medical Center — IT Security Awareness</p>
+      <div class="campaign-tag">Security Awareness Campaign 2025 · Stay Alert · Stay Secure</div>
+    </header>
+
+    <main class="card">
+      <section>
+        <h2>What is Phishing?</h2>
+        <p>Phishing is a deceptive cyber attack where attackers impersonate trusted sources to trick you into sharing confidential information like passwords, patient data, or financial credentials. This campaign aims to train every CMC employee to recognize and report such threats effectively.</p>
+      </section>
+
+      <section>
+        <h2>Tips to Avoid Phishing</h2>
+        <div class="tips">
+          <div class="tip-box">
+            <strong>✅ Check the Sender’s Address</strong>
+            <p>Always verify the sender’s email domain. Example: <span class="highlight">@canadiancmc.com</span> vs fake ones like <span class="highlight">@canadiancmc.co</span>.</p>
+          </div>
+          <div class="tip-box">
+            <strong>🔍 Hover Before You Click</strong>
+            <p>Hover over links to see the real URL before clicking. If unsure, do not open it.</p>
+          </div>
+          <div class="tip-box danger">
+            <strong>⚠ Beware of Urgent Messages</strong>
+            <p>Phishers create panic — “Your account will be locked!” — to make you click without thinking.</p>
+          </div>
+          <div class="tip-box">
+            <strong>📎 Don’t Download Unknown Attachments</strong>
+            <p>Even if an email looks official, verify before downloading or opening attachments.</p>
+          </div>
+          <div class="tip-box">
+            <strong>🧠 Look for Grammar Mistakes</strong>
+            <p>Professional messages rarely contain typos or formatting errors — that’s a red flag!</p>
+          </div>
+          <div class="tip-box danger">
+            <strong>🚫 Never Share Your Password</strong>
+            <p>IT or HR will never ask for your credentials or MFA codes via email or message.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>What To Do If You Clicked a Phishing Link</h2>
+        <ul>
+          <li>Disconnect your computer from the network immediately.</li>
+          <li>Contact IT Security at <strong>security@canadiancmc.com</strong> or call the internal helpdesk.</li>
+          <li>Change your password and enable MFA immediately.</li>
+          <li>Do not delete the email — IT may need it for investigation.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Remember</h2>
+        <p>Stay alert. <strong>Think before you click.</strong> Every CMC employee plays a vital role in protecting patient data and maintaining our organization’s integrity. Together, we can stop phishing threats before they start!</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2025 Canadian Medical Center Group — IT Security Awareness Campaign · Phishing Protection Initiative</p>
+    </footer>
+  </div>
+</body>
+</html>
